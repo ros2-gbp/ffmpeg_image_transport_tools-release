@@ -1,3 +1,26 @@
+## ffmpeg_image_transport_tools (lyrical) - 3.0.2-1
+
+The packages in the `ffmpeg_image_transport_tools` repository were released into the `lyrical` distro by running `/usr/bin/bloom-release --ros-distro lyrical ffmpeg_image_transport_tools` on `Thu, 17 Dec 2026 18:08:17 -0000`
+
+The `ffmpeg_image_transport_tools` package was released.
+
+Version of package(s) in repository `ffmpeg_image_transport_tools`:
+
+- upstream repository: https://github.com/ros-misc-utilities/ffmpeg_image_transport_tools.git
+- release repository: https://github.com/ros2-gbp/ffmpeg_image_transport_tools-release.git
+- rosdistro version: `3.0.1-3`
+- old version: `3.0.1-3`
+- new version: `3.0.2-1`
+
+Versions of tools used:
+
+- bloom version: `0.14.4`
+- catkin_pkg version: `1.1.1`
+- rosdep version: `0.27.0`
+- rosdistro version: `1.1.0`
+- vcstools version: `0.1.42`
+
+
 ## ffmpeg_image_transport_tools (jazzy) - 3.0.2-1
 
 The packages in the `ffmpeg_image_transport_tools` repository were released into the `jazzy` distro by running `/usr/bin/bloom-release --ros-distro jazzy ffmpeg_image_transport_tools` on `Thu, 17 Dec 2026 18:07:04 -0000`
